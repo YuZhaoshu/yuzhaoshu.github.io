@@ -17,16 +17,17 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! My name is Zhaoshu Yu (余兆舒 in Chinese). I am currently a fourth-year undergraduate student majoring in Applied Physics at Tongji University. In the latter half of this year, I shall commence doctoral studies at Tongji University's School of Computer Science and Technology under the supervision of Prof. [Jingkuan Song](https://jingkuansong.github.io/index.html).
+Hi! My name is Zhaoshu Yu (余兆舒 in Chinese). I am currently a Ph.D. student at Tongji University's School of Computer Science and Technology under the supervision of Prof. [Jingkuan Song](https://jingkuansong.github.io/index.html).
 
 My research interests focus on Vision-Language-Action Models, Embodied AI and Multimodel Learning.
 
 # 🔥 News
+- *2026.09*: &nbsp;🎉🎉 Our paper [A Survey on Efficient Vision-Language-Action Models](https://arxiv.org/abs/2510.24795) has been accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
 - *2025.10*: &nbsp;🎉🎉 We release [A Survey on Efficient Vision-Language-Action Models](https://arxiv.org/abs/2510.24795), the first comprehensive survey specifically dedicated to efficient Vision-Language-Action (VLA) models, providing an in-depth coverage of the entire model–training-data pipeline.
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv 2025</div><img src='images/evla_survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/evla_survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [A Survey on Efficient Vision-Language-Action Models.](https://arxiv.org/abs/2510.24795)
@@ -54,7 +55,7 @@ My research interests focus on Vision-Language-Action Models, Embodied AI and Mu
 
 # 📖 Educations
 - *2026.09 - unknown*, Tongji University, Shanghai, China, Ph.D. student of Computer Science and Technology.
-- *2022.09 - 2026.06 (expected)*, Tongji University, Shanghai, China, Bachelor of Applied Physics.
+- *2022.09 - 2026.06*, Tongji University, Shanghai, China, Bachelor of Applied Physics.
 
 <a href="https://www.easycounter.com/">
 <img src="https://www.easycounter.com/counter.php?zhaoshuyu"
