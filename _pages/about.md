@@ -30,8 +30,8 @@ My research interests focus on Embodied AI and Multimodel Learning.
 <div class="paper-box" id="activelab">
   <div class="paper-box-image">
     <div>
-      <div class="badge" style="position: static; display: inline-block; margin: 0 0 .45em">Benchmark</div>
-      <img src="https://yuzhaoshu.github.io/activelab/assets/media/benchmark-overview.webp" width="2049" height="1148" style="display: block; width: 100%; height: auto" loading="lazy" alt="ActiveLab overview showing the laboratory setup, data collection, task hierarchy and evaluation metrics">
+      <div class="badge">Benchmark</div>
+      <img src="https://yuzhaoshu.github.io/activelab/assets/media/benchmark-overview.webp" width="2049" height="1148" loading="lazy" alt="ActiveLab overview showing the laboratory setup, data collection, task hierarchy and evaluation metrics">
     </div>
   </div>
   <div class="paper-box-text">
@@ -45,12 +45,12 @@ My research interests focus on Embodied AI and Multimodel Learning.
   </div>
 </div>
 
-<div class="paper-box" id="wsa1" style="scroll-margin-top: 4rem">
+<div class="paper-box" id="wsa1">
   <div class="paper-box-image">
     <div>
-      <div class="badge" style="position: static; display: inline-block; margin: 0 0 .45em">ICLR 2027</div>
+      <div class="badge">ICLR 2027</div>
       <a class="image-popup" href="images/wsa1-overview.png" aria-label="Enlarge the WSA₁ overview">
-        <img src="images/wsa1-overview.png" width="2292" height="1476" style="display: block; width: 100%; height: auto" loading="lazy" alt="WSA₁ pretraining data, model architecture and robot control results">
+        <img src="images/wsa1-overview.png" width="2292" height="1476" loading="lazy" alt="WSA₁ pretraining data, model architecture and robot control results">
       </a>
     </div>
   </div>
@@ -65,12 +65,12 @@ My research interests focus on Embodied AI and Multimodel Learning.
   </div>
 </div>
 
-<div class="paper-box" id="efficient-vla-survey" style="scroll-margin-top: 4rem">
+<div class="paper-box" id="efficient-vla-survey">
   <div class="paper-box-image">
     <div>
-      <div class="badge" style="position: static; display: inline-block; margin: 0 0 .45em">TPAMI 2026</div>
+      <div class="badge">TPAMI 2026</div>
       <a class="image-popup" href="images/evla_survey.png?v=00dde4b3ca" aria-label="Enlarge the Efficient VLA survey table of contents">
-        <img src="images/evla_survey.png?v=00dde4b3ca" width="2160" height="1024" style="display: block; width: 100%; height: auto" loading="lazy" alt="Survey overview of efficient VLA model design, training, data collection and applications">
+        <img src="images/evla_survey.png?v=00dde4b3ca" width="2160" height="1024" loading="lazy" alt="Survey overview of efficient VLA model design, training, data collection and applications">
       </a>
     </div>
   </div>
