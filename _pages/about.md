@@ -27,6 +27,26 @@ My research interests focus on Vision-Language-Action Models, Embodied AI and Mu
 
 # 📝 Publications 
 
+<div class="paper-box" id="activelab">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">Benchmark</div>
+      <img src="https://yuzhaoshu.github.io/activelab/assets/media/activelab-overview.webp" width="1920" height="1080" style="width: 100%" loading="lazy" alt="The three-arm ActiveLab robot at a laboratory workbench">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <p><a href="https://yuzhaoshu.github.io/activelab/">ActiveLab: Benchmarking Precise Manipulation with Active Perception in Real-World Laboratories</a></p>
+    <p>Sen Wang<sup>*</sup>, <strong>Zhaoshu Yu</strong><sup>*</sup>, Xuanhan Wang, Xinning Zhang, Yuxuan Wang, Yiming Qin, Haotian Xue, Xiangxu Kong, Haohang Feng, Jiarui Liu, Libin Cao, Ruoyu Li, Zhengtian Li, Duo Peng, Peng-Fei Zhang, Ying Cheng, Lianli Gao, Pengpeng Zeng, Jingkuan Song, and Heng Tao Shen<br>
+    <small><sup>*</sup> Equal contribution</small></p>
+    <p>ActiveLab evaluates how robots coordinate camera motion with precise manipulation across 53 real-world laboratory tasks and 15,600 episodes.</p>
+    <p>
+      <a href="https://yuzhaoshu.github.io/activelab/"><strong>Project</strong></a> ·
+      <a href="https://yuzhaoshu.github.io/activelab/assets/media/ActiveLab%EF%BC%9A%20Benchmarking%20Precise%20Manipulation%20with%20Active%20Perception%20in%20Real-World%20Laboratories.pdf" type="application/pdf"><strong>Paper (PDF)</strong></a> ·
+      <a href="https://yuzhaoshu.github.io/activelab/#overview-video"><strong>Video</strong></a>
+    </p>
+  </div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/evla_survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
