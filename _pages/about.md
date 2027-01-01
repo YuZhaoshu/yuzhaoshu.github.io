@@ -38,7 +38,6 @@ My research interests focus on Vision-Language-Action Models, Embodied AI and Mu
     <p><a href="https://yuzhaoshu.github.io/activelab/">ActiveLab: Benchmarking Precise Manipulation with Active Perception in Real-World Laboratories</a></p>
     <p>Sen Wang<sup>*</sup>, <strong>Zhaoshu Yu</strong><sup>*</sup>, Xuanhan Wang, Xinning Zhang, Yuxuan Wang, Yiming Qin, Haotian Xue, Xiangxu Kong, Haohang Feng, Jiarui Liu, Libin Cao, Ruoyu Li, Zhengtian Li, Duo Peng, Peng-Fei Zhang, Ying Cheng, Lianli Gao, Pengpeng Zeng, Jingkuan Song, and Heng Tao Shen<br>
     <small><sup>*</sup> Equal contribution</small></p>
-    <p>ActiveLab evaluates how robots coordinate camera motion with precise manipulation across 53 real-world laboratory tasks and 15,600 episodes.</p>
     <p>
       <a href="https://yuzhaoshu.github.io/activelab/"><strong>Project</strong></a> ·
       <span role="link" aria-disabled="true" title="Dataset link coming soon"><strong>Dataset</strong></span>
