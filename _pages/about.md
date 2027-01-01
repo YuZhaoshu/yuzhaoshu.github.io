@@ -19,7 +19,7 @@ redirect_from:
 
 Hi! My name is Zhaoshu Yu (余兆舒 in Chinese). I am currently a Ph.D. student at Tongji University's School of Computer Science and Technology under the supervision of Prof. [Jingkuan Song](https://jingkuansong.github.io/index.html).
 
-My research interests focus on Vision-Language-Action Models, Embodied AI and Multimodel Learning.
+My research interests focus on Embodied AI and Multimodel Learning.
 
 # 🔥 News
 - *2026.09*: &nbsp;🎉🎉 Our paper [A Survey on Efficient Vision-Language-Action Models](https://arxiv.org/abs/2510.24795) has been accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
@@ -45,7 +45,35 @@ My research interests focus on Vision-Language-Action Models, Embodied AI and Mu
   </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/evla_survey.png' alt="sym" width="100%"></div></div>
+<div class="paper-box" id="wsa1" style="scroll-margin-top: 4rem">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge" style="position: static; display: inline-block; margin: 0 0 .45em">ICLR 2027</div>
+      <a class="image-popup" href="images/wsa1-overview.png" aria-label="Enlarge the WSA₁ overview">
+        <img src="images/wsa1-overview.png" width="2292" height="1476" style="display: block; width: 100%; height: auto" loading="lazy" alt="WSA₁ pretraining data, model architecture and robot control results">
+      </a>
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2607.03941">WSA<sub>1</sub>: a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control</a></p>
+    <p>Jiahao Jiang, Jianing Zhang, Xuanhan Wang, Duo Peng, Ruidong Chen, Zhenhan Yin, Sen Wang, <strong>Zhaoshu Yu</strong>, Pengpeng Zeng, Xiaofeng Cao, Jingkuan Song, and Heng Tao Shen</p>
+    <p>
+      <a href="https://zaleni.github.io/WSA1/"><strong>Project</strong></a> ·
+      <a href="https://github.com/zaleni/WSA"><strong>GitHub</strong></a> ·
+      <a href="https://huggingface.co/collections/zaleni/wsa1"><strong>Models</strong></a>
+    </p>
+  </div>
+</div>
+
+<div class="paper-box" id="efficient-vla-survey" style="scroll-margin-top: 4rem">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge" style="position: static; display: inline-block; margin: 0 0 .45em">TPAMI 2026</div>
+      <a class="image-popup" href="images/evla_survey.png?v=00dde4b3ca" aria-label="Enlarge the Efficient VLA survey table of contents">
+        <img src="images/evla_survey.png?v=00dde4b3ca" width="2160" height="1024" style="display: block; width: 100%; height: auto" loading="lazy" alt="Survey overview of efficient VLA model design, training, data collection and applications">
+      </a>
+    </div>
+  </div>
 <div class='paper-box-text' markdown="1">
 
 [A Survey on Efficient Vision-Language-Action Models.](https://arxiv.org/abs/2510.24795)
