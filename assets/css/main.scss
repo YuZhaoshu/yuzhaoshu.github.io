@@ -51,26 +51,25 @@
 }
 
 .paper-box-image {
+  position: relative;
   width: 100%;
-  max-width: calc(400px + 5.25rem);
-}
-
-/* Keep the label beside the figure so only the image sets the row height. */
-.paper-box-image > div {
-  display: grid;
-  grid-template-columns: 5.25rem minmax(0, 1fr);
-  align-items: start;
+  max-width: 400px;
 }
 
 .paper-box-image .badge {
-  margin-top: .35rem;
+  position: absolute;
+  top: 1rem;
+  left: -.4rem;
+  z-index: 1;
+  pointer-events: none;
+  min-width: 5.25rem;
   padding: .2em .3em;
   background-color: #00369f;
   color: white;
   font-size: .8em;
   font-weight: 600;
   text-align: center;
-  border-radius: 3px 0 0 3px;
+  border-radius: 3px;
 }
 
 .paper-box-image a,
@@ -107,6 +106,10 @@
 
   .paper-box-image {
     flex: 0 0 45%;
+  }
+
+  .paper-box-image .badge {
+    left: -.65rem;
   }
 
   .paper-box-text {
