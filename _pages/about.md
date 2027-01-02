@@ -37,7 +37,7 @@ My research interests focus on Embodied AI and Multimodel Learning.
     </div>
   </div>
   <div class="paper-box-text">
-    <p><a href="https://yuzhaoshu.github.io/activelab/">ActiveLab: Benchmarking Precise Manipulation with Active Perception in Real-World Laboratories</a></p>
+    <p><a href="https://yuzhaoshu.github.io/activelab/assets/media/ActiveLab_paper.pdf" type="application/pdf">ActiveLab: Benchmarking Precise Manipulation with Active Perception in Real-World Laboratories</a></p>
     <p>Sen Wang<sup>*</sup>, <strong>Zhaoshu Yu</strong><sup>*</sup>, Xuanhan Wang, Xinning Zhang, Yuxuan Wang, Yiming Qin, Haotian Xue, Xiangxu Kong, Haohang Feng, Jiarui Liu, Libin Cao, Ruoyu Li, Zhengtian Li, Duo Peng, Peng-Fei Zhang, Ying Cheng, Lianli Gao, Pengpeng Zeng, Jingkuan Song, and Heng Tao Shen<br>
     <small><sup>*</sup> Equal contribution</small></p>
     <p>
