@@ -41,8 +41,9 @@ My research interests focus on Embodied AI and Multimodel Learning.
     <p>Sen Wang<sup>*</sup>, <strong>Zhaoshu Yu</strong><sup>*</sup>, Xuanhan Wang, Xinning Zhang, Yuxuan Wang, Yiming Qin, Haotian Xue, Xiangxu Kong, Haohang Feng, Jiarui Liu, Libin Cao, Ruoyu Li, Zhengtian Li, Duo Peng, Peng-Fei Zhang, Ying Cheng, Lianli Gao, Pengpeng Zeng, Jingkuan Song, and Heng Tao Shen<br>
     <small><sup>*</sup> Equal contribution</small></p>
     <p>
-      <a href="https://yuzhaoshu.github.io/activelab/"><strong>Project</strong></a> ·
+      <a href="https://yuzhaoshu.github.io/activelab/"><strong>Project</strong></a>
       <span role="link" aria-disabled="true" title="Dataset link coming soon"><strong>Dataset</strong></span>
+      <a href="https://yuzhaoshu.github.io/activelab/challenge.html"><strong>Challenge</strong></a>
     </p>
   </div>
 </div>
@@ -60,8 +61,8 @@ My research interests focus on Embodied AI and Multimodel Learning.
     <p><a href="https://arxiv.org/abs/2607.03941">WSA<sub>1</sub>: a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control</a></p>
     <p>Jiahao Jiang, Jianing Zhang, Xuanhan Wang, Duo Peng, Ruidong Chen, Zhenhan Yin, Sen Wang, <strong>Zhaoshu Yu</strong>, Pengpeng Zeng, Xiaofeng Cao, Jingkuan Song, and Heng Tao Shen</p>
     <p>
-      <a href="https://zaleni.github.io/WSA1/"><strong>Project</strong></a> ·
-      <a href="https://github.com/zaleni/WSA"><strong>GitHub</strong></a> ·
+      <a href="https://zaleni.github.io/WSA1/"><strong>Project</strong></a>
+      <a href="https://github.com/zaleni/WSA"><strong>GitHub</strong></a>
       <a href="https://huggingface.co/collections/zaleni/wsa1"><strong>Models</strong></a>
     </p>
   </div>
