@@ -22,6 +22,8 @@ Hi! My name is Zhaoshu Yu (余兆舒 in Chinese). I am currently a Ph.D. student
 My research interests focus on Embodied AI and Multimodel Learning.
 
 # 🔥 News
+- *2027.01*: &nbsp;🎉🎉 We’re open-sourcing the [ActiveLab dataset](https://yuzhaoshu.github.io/activelab/#dataset) and launching the [ActiveLab Challenge](https://yuzhaoshu.github.io/activelab/challenge.html). Everyone is welcome to compete and test their policies on real robots!
+- *2026.12*: &nbsp;🎉🎉 Our paper [WSA<sub>1</sub>: a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control](https://zaleni.github.io/WSA1/) has been accepted at ICLR 2027.
 - *2026.09*: &nbsp;🎉🎉 Our paper [A Survey on Efficient Vision-Language-Action Models](https://arxiv.org/abs/2510.24795) has been accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).
 - *2025.10*: &nbsp;🎉🎉 We release [A Survey on Efficient Vision-Language-Action Models](https://arxiv.org/abs/2510.24795), the first comprehensive survey specifically dedicated to efficient Vision-Language-Action (VLA) models, providing an in-depth coverage of the entire model–training-data pipeline.
 
