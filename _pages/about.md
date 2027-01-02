@@ -78,7 +78,7 @@ My research interests focus on Embodied AI and Multimodel Learning.
   </div>
 <div class='paper-box-text' markdown="1">
 
-[A Survey on Efficient Vision-Language-Action Models.](https://arxiv.org/abs/2510.24795)
+[A Survey on Efficient Vision-Language-Action Models.](https://ieeexplore.ieee.org/document/11692675/)
 
 **Zhaoshu Yu**, Bo Wang, Pengpeng Zeng, Haonan Zhang, Ji Zhang, Zheng Wang, Lianli Gao, Jingkuan Song, Nicu Sebe, and Heng Tao Shen
 
